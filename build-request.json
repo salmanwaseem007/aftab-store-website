@@ -1,0 +1,39 @@
+{
+  "kind": "build_request",
+  "title": "Update Internet Identity alternative origins configuration",
+  "projectName": "Aftab Store",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Overwrite the content of frontend/public/.well-known/ii-alternative-origins with the following exact JSON: {\"alternativeOrigins\": [\"https://v2.aftabstore.com\",\"https://www.v2.aftabstore.com\",\"https://aftabstore.com\",\"https://www.aftabstore.com\"]}",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "Overwrite the following content in ii-alternative-origins: {\"alternativeOrigins\": [\"https://v2.aftabstore.com\",\"https://www.v2.aftabstore.com\",\"https://aftabstore.com\",\"https://www.aftabstore.com\"]}"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The file frontend/public/.well-known/ii-alternative-origins exists",
+        "The file contains exactly the specified JSON content with all four domain URLs",
+        "No other files are modified"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any other files in the project",
+    "Preserve the exact JSON formatting and domain URLs as specified"
+  ],
+  "nonGoals": [
+    "Adding additional alternative origins",
+    "Modifying Internet Identity authentication logic",
+    "Changing any backend configuration"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

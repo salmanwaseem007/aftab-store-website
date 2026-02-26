@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update Internet Identity alternative origins configuration",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Overwrite frontend/public/.well-known/ii-alternative-origins with specified JSON containing four alternative origin URLs",
+      "acceptanceCriteria": [
+        "The file frontend/public/.well-known/ii-alternative-origins exists",
+        "The file contains exactly the specified JSON content with all four domain URLs",
+        "No other files are modified"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/.well-known/ii-alternative-origins",
+          "operation": "modify",
+          "description": "Overwrite the entire file content with the following exact JSON: {\"alternativeOrigins\": [\"https://v2.aftabstore.com\",\"https://www.v2.aftabstore.com\",\"https://aftabstore.com\",\"https://www.aftabstore.com\"]}. This configures Internet Identity to accept authentication from these four alternative domain origins."
+        }
+      ]
+    }
+  ]
+}

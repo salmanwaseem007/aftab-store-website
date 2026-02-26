@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Aftab Store - Internet Identity integration project with custom domain configuration",
+  "architectural_notes": [
+    "Internet Identity integration with alternative origins for custom domains (v2.aftabstore.com, aftabstore.com)",
+    "ii-alternative-origins file in .well-known directory for domain compatibility"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-overwrite-the-content-of-frontend-public-well-known-ii-alternative-origins-with-the-following-exact-json-alternativeorigins-https-v2-aftabstore-com-https-www-v2-aftabstore-com-https-aftabstore-com-https-www-aftabstore-com",
+      "title": "Overwrite the content of frontend/public/.well-known/ii-alternative-origins with the following exact JSON: {\"alternativeOrigins\": [\"https://v2.aftabstore.com\",\"https://www.v2.aftabstore.com\",\"https://aftabstore.com\",\"https://www.aftabstore.com\"]}",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "projectName": "Aftab Store",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
